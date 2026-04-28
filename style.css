@@ -1,0 +1,17 @@
+body {
+  text-align: center;
+  font-family: Bold;
+}
+
+input {
+  width: 200px;
+  height: 30px;
+  font-size: 18px;
+  text-align: right;
+}
+
+button {
+  width: 45px;
+  height: 45px;
+  margin: 5px;
+}
